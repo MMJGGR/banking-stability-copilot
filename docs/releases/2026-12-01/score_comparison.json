@@ -1,0 +1,381 @@
+{
+  "schema_version": 1,
+  "comparison_date": "2026-12-01",
+  "baseline": {
+    "snapshot_id": "2026-11-21",
+    "data_manifest_sha256": "d424d59548b1d81477b92329ec66eecc4fee7981dc2e83671321e96afc4b3e55",
+    "risk_model_sha256": "42e82ea865cffdec412a1be3065508cd0a88fce7d712b8a04fc7cecf386fa41a",
+    "inference_pipeline_sha256": "af2f6625fedc43e86dc184c05bb4f42d15e466d7f554889f8c0a208101c9e879"
+  },
+  "candidate": {
+    "snapshot_id": "2026-12-01",
+    "status": "verified",
+    "data_manifest_sha256": "7537a980b2556017df276706c0cea059a1546ae467e64bafd2badd210028f758",
+    "risk_model_sha256": "19a53b5bfec3dd3c6d18ec99027016dca4c0dfe978ba32e93074033483a910ba",
+    "inference_pipeline_sha256": "740b195954a9ac2af941eea9a6d38a0a93534429209e2f646e0739821216f818",
+    "classifier_sha256": "054811a0b12133592bd22de64e2141c6c969d473963170199cff441e8e689aee",
+    "classifier_action": "preserved unchanged; no new classifier validation or recertification is implied"
+  },
+  "method": "Loaded the serialized country_scores tables from the two candidate bundles, aligned by ISO3 country_code, and compared the persisted risk_score and risk_category for their common scored country universe. This is a like-for-like comparison against the then-current 2026-11-21 serving snapshot; it is not a comparison against the older 2026-09-15 production model.",
+  "comparison": {
+    "countries_compared": 201,
+    "mean_absolute_score_change": 0.007462686567164178,
+    "median_absolute_score_change": 0,
+    "maximum_absolute_score_change": 0.10000000000000053,
+    "countries_with_any_score_change": 15,
+    "countries_moving_at_least_1_point": 0,
+    "countries_moving_at_least_3_points": 0,
+    "spearman_rank_correlation": 0.9998783932557609,
+    "risk_tier_changes": 2,
+    "governance_thresholds": {
+      "mean_absolute_score_change_review_if_above": 0.5,
+      "countries_moving_at_least_1_point_review_if_above": 20,
+      "spearman_review_if_below": 0.9,
+      "any_country_moving_at_least_3_points_requires_review": true,
+      "risk_tier_changes_review_if_above": 15
+    },
+    "outcome_against_current_snapshot": "All numeric review thresholds pass; two risk-tier changes are below the 15-country threshold. Both tier changes are single-tenth-point boundary crossings at a score of 4.0/4.1."
+  },
+  "score_movements": [
+    {
+      "country_code": "CHL",
+      "country_name": "Chile",
+      "baseline_score": 3.8,
+      "candidate_score": 3.7,
+      "delta": -0.1,
+      "baseline_tier": "3-4: Low Risk",
+      "candidate_tier": "3-4: Low Risk"
+    },
+    {
+      "country_code": "CIV",
+      "country_name": "Côte d'Ivoire",
+      "baseline_score": 7.6,
+      "candidate_score": 7.7,
+      "delta": 0.1,
+      "baseline_tier": "7-8: High Risk",
+      "candidate_tier": "7-8: High Risk"
+    },
+    {
+      "country_code": "DZA",
+      "country_name": "Algeria",
+      "baseline_score": 8.5,
+      "candidate_score": 8.6,
+      "delta": 0.1,
+      "baseline_tier": "9-10: Very High Risk",
+      "candidate_tier": "9-10: Very High Risk"
+    },
+    {
+      "country_code": "HND",
+      "country_name": "Honduras",
+      "baseline_score": 6,
+      "candidate_score": 5.9,
+      "delta": -0.1,
+      "baseline_tier": "5-6: Moderate Risk",
+      "candidate_tier": "5-6: Moderate Risk"
+    },
+    {
+      "country_code": "KWT",
+      "country_name": "Kuwait",
+      "baseline_score": 3.9,
+      "candidate_score": 3.8,
+      "delta": -0.1,
+      "baseline_tier": "3-4: Low Risk",
+      "candidate_tier": "3-4: Low Risk"
+    },
+    {
+      "country_code": "MNE",
+      "country_name": "Montenegro",
+      "baseline_score": 4.1,
+      "candidate_score": 4,
+      "delta": -0.1,
+      "baseline_tier": "5-6: Moderate Risk",
+      "candidate_tier": "3-4: Low Risk"
+    },
+    {
+      "country_code": "MWI",
+      "country_name": "Malawi",
+      "baseline_score": 7.4,
+      "candidate_score": 7.5,
+      "delta": 0.1,
+      "baseline_tier": "7-8: High Risk",
+      "candidate_tier": "7-8: High Risk"
+    },
+    {
+      "country_code": "NAM",
+      "country_name": "Namibia",
+      "baseline_score": 4,
+      "candidate_score": 4.1,
+      "delta": 0.1,
+      "baseline_tier": "3-4: Low Risk",
+      "candidate_tier": "5-6: Moderate Risk"
+    },
+    {
+      "country_code": "NLD",
+      "country_name": "Netherlands",
+      "baseline_score": 3.3,
+      "candidate_score": 3.4,
+      "delta": 0.1,
+      "baseline_tier": "3-4: Low Risk",
+      "candidate_tier": "3-4: Low Risk"
+    },
+    {
+      "country_code": "POL",
+      "country_name": "Poland",
+      "baseline_score": 2.9,
+      "candidate_score": 2.8,
+      "delta": -0.1,
+      "baseline_tier": "3-4: Low Risk",
+      "candidate_tier": "3-4: Low Risk"
+    },
+    {
+      "country_code": "SLV",
+      "country_name": "El Salvador",
+      "baseline_score": 6.7,
+      "candidate_score": 6.6,
+      "delta": -0.1,
+      "baseline_tier": "7-8: High Risk",
+      "candidate_tier": "7-8: High Risk"
+    },
+    {
+      "country_code": "SWZ",
+      "country_name": "Eswatini",
+      "baseline_score": 7.5,
+      "candidate_score": 7.4,
+      "delta": -0.1,
+      "baseline_tier": "7-8: High Risk",
+      "candidate_tier": "7-8: High Risk"
+    },
+    {
+      "country_code": "TTO",
+      "country_name": "Trinidad and Tobago",
+      "baseline_score": 4.2,
+      "candidate_score": 4.1,
+      "delta": -0.1,
+      "baseline_tier": "5-6: Moderate Risk",
+      "candidate_tier": "5-6: Moderate Risk"
+    },
+    {
+      "country_code": "WSM",
+      "country_name": "Samoa",
+      "baseline_score": 1.9,
+      "candidate_score": 1.8,
+      "delta": -0.1,
+      "baseline_tier": "1-2: Very Low Risk",
+      "candidate_tier": "1-2: Very Low Risk"
+    },
+    {
+      "country_code": "ZAF",
+      "country_name": "South Africa",
+      "baseline_score": 3.8,
+      "candidate_score": 3.9,
+      "delta": 0.1,
+      "baseline_tier": "3-4: Low Risk",
+      "candidate_tier": "3-4: Low Risk"
+    }
+  ],
+  "tier_change_review": [
+    {
+      "country_code": "MNE",
+      "country_name": "Montenegro",
+      "transition": "5-6: Moderate Risk -> 3-4: Low Risk",
+      "scores": "4.1 -> 4.0",
+      "observed_feature_matrix_change": false,
+      "note": "No country-level feature_values cell changed for Montenegro between the two serialized model inputs. This report does not assert a specific feature driver; the small score movement is consistent with a refitted cross-country scoring reference."
+    },
+    {
+      "country_code": "NAM",
+      "country_name": "Namibia",
+      "transition": "3-4: Low Risk -> 5-6: Moderate Risk",
+      "scores": "4.0 -> 4.1",
+      "changed_feature": {
+        "feature": "credit_growth_3yr",
+        "baseline": 12.579849158307766,
+        "candidate": 12.440105517470212
+      }
+    }
+  ],
+  "feature_matrix_changes": {
+    "shared_country_rows": 214,
+    "feature_columns_changed": 39,
+    "countries_with_at_least_one_feature_value_change": 142,
+    "most_changed_columns_by_country_count": [
+      {
+        "feature": "credit_growth_3yr",
+        "countries": 104
+      },
+      {
+        "feature": "m2_to_reserves",
+        "countries": 78
+      },
+      {
+        "feature": "sovereign_liability_to_reserves",
+        "countries": 10
+      },
+      {
+        "feature": "sovereign_exposure_ratio",
+        "countries": 9
+      },
+      {
+        "feature": "bank_liability_to_nfa",
+        "countries": 9
+      },
+      {
+        "feature": "capital_adequacy",
+        "countries": 8
+      },
+      {
+        "feature": "npl_ratio",
+        "countries": 8
+      },
+      {
+        "feature": "roe",
+        "countries": 8
+      },
+      {
+        "feature": "roa",
+        "countries": 8
+      },
+      {
+        "feature": "liquid_assets_total",
+        "countries": 8
+      }
+    ],
+    "data_coverage_changed_for_scored_countries": false
+  },
+  "source_vintage_comparison": {
+    "new_publication_signal": "A newer official IMF MFS/DC source snapshot was returned by the existing IMF SDMX MFS_DC dataflow in the 2026-12-01 retrieval. The candidate retained the existing dataflow version 8.0.0; the repo evidence establishes changed upstream contents relative to 2026-11-21, but does not independently establish the precise upstream publication date.",
+    "sources": [
+      {
+        "source": "FSIBSIS",
+        "baseline_rows": 11631,
+        "candidate_rows": 11631,
+        "delta_rows": 0,
+        "latest_observation_baseline": "2026-09-30",
+        "latest_observation_candidate": "2026-09-30",
+        "cache_changed": true
+      },
+      {
+        "source": "FSIC",
+        "baseline_rows": 1304720,
+        "candidate_rows": 1306520,
+        "delta_rows": 1800,
+        "latest_observation_baseline": "2026-09-30",
+        "latest_observation_candidate": "2026-09-30",
+        "cache_changed": true
+      },
+      {
+        "source": "MFS",
+        "baseline_rows": 4637184,
+        "candidate_rows": 4644107,
+        "delta_rows": 6923,
+        "latest_observation_baseline": "2026-10-31",
+        "latest_observation_candidate": "2026-10-31",
+        "cache_changed": true
+      },
+      {
+        "source": "WEO",
+        "baseline_rows": 314895,
+        "candidate_rows": 314895,
+        "delta_rows": 0,
+        "latest_observation_baseline": "2025-12-31",
+        "latest_observation_candidate": "2025-12-31",
+        "cache_changed": false
+      },
+      {
+        "source": "WGI",
+        "baseline_rows": 5508,
+        "candidate_rows": 5508,
+        "delta_rows": 0,
+        "latest_observation_baseline": "2025-12-31",
+        "latest_observation_candidate": "2025-12-31",
+        "cache_changed": false
+      }
+    ],
+    "cache_hashes": {
+      "FSIBSIS": {
+        "baseline": "33c250d4e1650f3ce3e18939ba2916d6b92166a35f42c3cf647d70d4391b5204",
+        "candidate": "87014fb4c5011f52fc69ad1abfb14563804d26f2e5773c2fd387634e0b64abb4"
+      },
+      "FSIC": {
+        "baseline": "9d0e69ed9ebf8766b35a6bff360465744174fc7edbc236723c41340db7ba6371",
+        "candidate": "c7cf5e2c45b08750155b3e20ac4430bf765b6135c907fe2031a0feee06b3a405"
+      },
+      "MFS": {
+        "baseline": "e87cb788cfb2742a676b950739051e71ea7f717e31176c0d423d2bd57984fa51",
+        "candidate": "228b6a2e491cefdcc0c544183a12ae7f463cc92a18ea5f82bdad0d1601e1c5c5"
+      },
+      "WEO": {
+        "baseline": "b8d6e13bfa16aba076a657275169153af53c21d8d9be0d90517a8b59ab8ade43",
+        "candidate": "b8d6e13bfa16aba076a657275169153af53c21d8d9be0d90517a8b59ab8ade43"
+      },
+      "WGI": {
+        "baseline": "60df2f14f264c7ab38a754b7c30fc2f7d8a7f6116dbe30d87683f6669fedb83f",
+        "candidate": "60df2f14f264c7ab38a754b7c30fc2f7d8a7f6116dbe30d87683f6669fedb83f"
+      }
+    },
+    "candidate_retrieval": {
+      "FSIBSIS": {
+        "remote_version": "IMF.STA:FSIBSIS(18.0.0)",
+        "retrieved_at": "2026-12-01T05:34:21.084444+00:00",
+        "bytes": 143282925,
+        "sha256": "3437583f79697e505d70ccd78b7d7869ecb2519bc1077ad6b5798a7ee53deca3"
+      },
+      "FSIC": {
+        "remote_version": "IMF.STA:FSIC(13.0.1)",
+        "retrieved_at": "2026-12-01T05:32:35.444226+00:00",
+        "bytes": 151249490,
+        "sha256": "f4d8207c6fd6a816eff131ab43d1843d8500937519f567818a7047dc99878f85"
+      },
+      "MFS": {
+        "remote_version": "IMF.STA:MFS_DC(8.0.0)",
+        "retrieved_at": "2026-12-01T05:33:57.229877+00:00",
+        "bytes": 492359322,
+        "sha256": "fc46b07514f2502593908a48f13f4b5b22a6c36ea607d2e2387db00011c0c23b"
+      },
+      "WEO": {
+        "remote_version": "IMF.RES:WEO(9.0.0)",
+        "retrieved_at": "2026-12-01T05:32:16.837921+00:00",
+        "bytes": 36725490,
+        "sha256": "e0a46b152af5cb2aa17dcaa553f9421e769017fb8f7d2c86d373309352833abe"
+      },
+      "WGI": {
+        "retrieved_at": "2026-12-01T05:34:42.471649+00:00",
+        "bytes": 2141551,
+        "sha256": "f73fff8c8cb203465af763bf2a359e021e95173d7057a16aecf4d568192e1491"
+      }
+    },
+    "interpretation": "Source contents changed for FSIBSIS, FSIC and MFS. Only FSIC and MFS normalized row counts increased; latest observation dates did not advance. WEO and WGI caches are byte-identical. The manifest does not establish that the added source rows are all new-period observations; it records an updated source vintage/revision."
+  },
+  "validation": {
+    "unit_tests": {
+      "passed": 303,
+      "skipped": 1,
+      "failed": 0,
+      "warning_count": 1
+    },
+    "dependency_check": "python -m pip check passed",
+    "model_checks": {
+      "passed": 3,
+      "failed": 0
+    },
+    "candidate_manifest": "verified; official_api_sdmx_worldbank; cutoff_verified=true",
+    "serving_smoke": [
+      "all manifest artifacts present and checksum-valid",
+      "risk model loads and checksum matches",
+      "201 scored countries",
+      "all risk scores in [1,10]",
+      "98% of scored countries have display names",
+      "imputed sidecar preserves observed raw values"
+    ],
+    "classifier": "checksum-verified and unchanged from the approved preserved legacy object"
+  },
+  "release_status": {
+    "state": "verified_candidate_only",
+    "promotion_authorized": false,
+    "reason": [
+      "The 2026-11-21 release record still requires owner review: its comparison against the 2026-09-15 production baseline identified 29 risk-tier changes, above the governance threshold of 15.",
+      "Although the new 2026-12-01 candidate has only two tier changes relative to the current 2026-11-21 active snapshot, the outstanding prior production-baseline review is not resolved by this incremental comparison.",
+      "No complete 2026-11-21 rollback bundle was found under artifacts/snapshots/. The current master serving artifacts remain untouched; archive a complete last-known-good bundle before a future merge."
+    ]
+  }
+}
