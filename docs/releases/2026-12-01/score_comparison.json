@@ -243,7 +243,7 @@
     "data_coverage_changed_for_scored_countries": false
   },
   "source_vintage_comparison": {
-    "new_publication_signal": "IMF MFS/DC table set published 2026-11-27; refreshed from the existing official IMF SDMX MFS_DC dataflow, version 8.0.0.",
+    "new_publication_signal": "A newer official IMF MFS/DC source snapshot was returned by the existing IMF SDMX MFS_DC dataflow in the 2026-12-01 retrieval. The candidate retained the existing dataflow version 8.0.0; the repo evidence establishes changed upstream contents relative to 2026-11-21, but does not independently establish the precise upstream publication date.",
     "sources": [
       {
         "source": "FSIBSIS",
