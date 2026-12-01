@@ -1,8 +1,8 @@
 {
   "baseline": {
-    "absolute_coverage_score_correlation": 0.37638409023454894,
+    "absolute_coverage_score_correlation": 0.37650598823866854,
     "countries": 201,
-    "coverage_score_correlation": -0.37638409023454894,
+    "coverage_score_correlation": -0.37650598823866854,
     "risk_floor_count": 18
   },
   "crisis_labels": {
@@ -17,29 +17,29 @@
       "countries": 201,
       "countries_moving_at_least_one_point": 2,
       "maximum_absolute_score_change": 1.3000000000000007,
-      "mean_absolute_score_change": 0.13333333333333333,
-      "rank_correlation": 0.9967780277149011
+      "mean_absolute_score_change": 0.13184079601990048,
+      "rank_correlation": 0.9967876268635015
     },
     "no_gdp_orientation": {
       "countries": 201,
       "countries_moving_at_least_one_point": 0,
       "maximum_absolute_score_change": 0.0,
       "mean_absolute_score_change": 0.0,
-      "rank_correlation": 1.0
+      "rank_correlation": 0.9999999999999999
     },
     "no_gdp_pca_input": {
       "countries": 201,
       "countries_moving_at_least_one_point": 1,
-      "maximum_absolute_score_change": 1.5,
-      "mean_absolute_score_change": 0.11094527363184074,
-      "rank_correlation": 0.9965288881615498
+      "maximum_absolute_score_change": 1.6000000000000005,
+      "mean_absolute_score_change": 0.11343283582089547,
+      "rank_correlation": 0.996367725378535
     },
     "no_risk_floors": {
       "countries": 201,
       "countries_moving_at_least_one_point": 12,
       "maximum_absolute_score_change": 3.2,
-      "mean_absolute_score_change": 0.16019900497512435,
-      "rank_correlation": 0.9680242595954232
+      "mean_absolute_score_change": 0.15920398009950246,
+      "rank_correlation": 0.9681896474356709
     }
   },
   "schema_version": 1

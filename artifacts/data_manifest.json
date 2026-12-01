@@ -2,23 +2,23 @@
   "artifacts": {
     "artifacts/government_liquidity_features_report.json": {
       "bytes": 3140,
-      "sha256": "2df71e968a7bdc5e2e6d8af5c02e6a74fee11feefe1739c1ae30e89511e3b185"
+      "sha256": "41d3651eea3617ac99922d2256d9189b96f393c1802c3157f45d525236be5268"
     },
     "artifacts/model_policy_audit.json": {
-      "bytes": 1459,
-      "sha256": "27cd6a2018cf319d06975ab470c37901c95518a392babd13286ca4e9c5285e92"
+      "bytes": 1488,
+      "sha256": "c64d4a737da4ee1f645eb4d462049570ee1c3ec27e1cc952edd47319e0251434"
     },
     "cache/FSIBSIS_cache.parquet": {
-      "bytes": 10216536,
-      "sha256": "33c250d4e1650f3ce3e18939ba2916d6b92166a35f42c3cf647d70d4391b5204"
+      "bytes": 10231884,
+      "sha256": "87014fb4c5011f52fc69ad1abfb14563804d26f2e5773c2fd387634e0b64abb4"
     },
     "cache/FSIC_cache.parquet": {
-      "bytes": 8375761,
-      "sha256": "9d0e69ed9ebf8766b35a6bff360465744174fc7edbc236723c41340db7ba6371"
+      "bytes": 8333543,
+      "sha256": "c7cf5e2c45b08750155b3e20ac4430bf765b6135c907fe2031a0feee06b3a405"
     },
     "cache/MFS_cache.parquet": {
-      "bytes": 25300439,
-      "sha256": "e87cb788cfb2742a676b950739051e71ea7f717e31176c0d423d2bd57984fa51"
+      "bytes": 25144737,
+      "sha256": "228b6a2e491cefdcc0c544183a12ae7f463cc92a18ea5f82bdad0d1601e1c5c5"
     },
     "cache/WEO_cache.parquet": {
       "bytes": 3165716,
@@ -33,20 +33,20 @@
       "sha256": "054811a0b12133592bd22de64e2141c6c969d473963170199cff441e8e689aee"
     },
     "cache/crisis_features.parquet": {
-      "bytes": 157171,
-      "sha256": "92f6e1a52988dbd25c176dc587281ceece5db906215ce3c6134e2a99f3b99980"
+      "bytes": 157170,
+      "sha256": "1bf3378e0905f39d68b199c02c8baf02eab4101222c75b4494d688470d908aa7"
     },
     "cache/imputed_features.parquet": {
-      "bytes": 171370,
-      "sha256": "03dcd13c9f5880182f5808113531c58e54b779e15b156f6020bf83ab1a0a686d"
+      "bytes": 171367,
+      "sha256": "52e14d3ce369a0de54e9701054871279887bafb4fc46887098e2da38f644fb52"
     },
     "cache/inference_pipeline.pkl": {
       "bytes": 172499,
-      "sha256": "af2f6625fedc43e86dc184c05bb4f42d15e466d7f554889f8c0a208101c9e879"
+      "sha256": "740b195954a9ac2af941eea9a6d38a0a93534429209e2f646e0739821216f818"
     },
     "cache/risk_model.pkl": {
       "bytes": 208064,
-      "sha256": "42e82ea865cffdec412a1be3065508cd0a88fce7d712b8a04fc7cecf386fa41a"
+      "sha256": "19a53b5bfec3dd3c6d18ec99027016dca4c0dfe978ba32e93074033483a910ba"
     },
     "data/reference/government_liquidity_features.parquet": {
       "bytes": 37956,
@@ -54,14 +54,14 @@
     },
     "data/reference/government_liquidity_features_report.json": {
       "bytes": 3140,
-      "sha256": "2df71e968a7bdc5e2e6d8af5c02e6a74fee11feefe1739c1ae30e89511e3b185"
+      "sha256": "41d3651eea3617ac99922d2256d9189b96f393c1802c3157f45d525236be5268"
     },
     "data/reference/government_liquidity_observations.parquet": {
       "bytes": 360230,
       "sha256": "d15026bf9b029bca95d0eedb3214232ab217d10920e99020edf511237fa8417f"
     }
   },
-  "as_of_date": "2026-11-21",
+  "as_of_date": "2026-12-01",
   "classifier_preservation": {
     "human_promotion_approved": false,
     "mode": "preserved",
@@ -72,62 +72,62 @@
       "sha256": "054811a0b12133592bd22de64e2141c6c969d473963170199cff441e8e689aee"
     }
   },
-  "generated_at": "2026-11-21T05:01:50.109317+00:00",
+  "generated_at": "2026-12-01T05:35:12.521914+00:00",
   "model": {
     "countries_trained": 201,
     "cutoff_verified": true,
-    "snapshot_date": "2026-11-21",
-    "training_date": "2026-11-21T05:01:42.495401"
+    "snapshot_date": "2026-12-01",
+    "training_date": "2026-12-01T05:35:07.486491"
   },
   "retrieval": {
     "FSIBSIS": {
-      "bytes": 143003249,
-      "path": "/home/runner/work/banking-stability-copilot/banking-stability-copilot/data/raw/sdmx_FSIBSIS_full_2026-11-21T050047Z.csv",
+      "bytes": 143282925,
+      "path": "/home/runner/work/banking-stability-copilot/banking-stability-copilot/data/raw/sdmx_FSIBSIS_full_2026-12-01T053409Z.csv",
       "remote_version": "IMF.STA:FSIBSIS(18.0.0)",
       "retrieval_method": "sdmx_api",
-      "retrieved_at": "2026-11-21T05:01:00.628391+00:00",
-      "sha256": "37ca2f3289a83b470ff087d2b90fe78e355c322ef38c04d898f310331a4b5965",
+      "retrieved_at": "2026-12-01T05:34:21.084444+00:00",
+      "sha256": "3437583f79697e505d70ccd78b7d7869ecb2519bc1077ad6b5798a7ee53deca3",
       "source": "FSIBSIS"
     },
     "FSIC": {
-      "bytes": 151040476,
-      "path": "/home/runner/work/banking-stability-copilot/banking-stability-copilot/data/raw/sdmx_FSIC_full_2026-11-21T045937Z.csv",
+      "bytes": 151249490,
+      "path": "/home/runner/work/banking-stability-copilot/banking-stability-copilot/data/raw/sdmx_FSIC_full_2026-12-01T053218Z.csv",
       "remote_version": "IMF.STA:FSIC(13.0.1)",
       "retrieval_method": "sdmx_api",
-      "retrieved_at": "2026-11-21T04:59:46.465070+00:00",
-      "sha256": "35b80cc0289d87a65ff51bfb9e5c9ff6f97edb15d5abdf5ffe73a643e96f60ce",
+      "retrieved_at": "2026-12-01T05:32:35.444226+00:00",
+      "sha256": "f4d8207c6fd6a816eff131ab43d1843d8500937519f567818a7047dc99878f85",
       "source": "FSIC"
     },
     "MFS": {
-      "bytes": 491638398,
-      "path": "/home/runner/work/banking-stability-copilot/banking-stability-copilot/data/raw/sdmx_MFS_full_2026-11-21T050007Z.csv",
+      "bytes": 492359322,
+      "path": "/home/runner/work/banking-stability-copilot/banking-stability-copilot/data/raw/sdmx_MFS_full_2026-12-01T053250Z.csv",
       "remote_version": "IMF.STA:MFS_DC(8.0.0)",
       "retrieval_method": "sdmx_api",
-      "retrieved_at": "2026-11-21T05:00:31.278405+00:00",
-      "sha256": "3829b2c6e6befae3650ef74a4297f2434a2ff39ff7d0cb8558d20fa237b8a990",
+      "retrieved_at": "2026-12-01T05:33:57.229877+00:00",
+      "sha256": "fc46b07514f2502593908a48f13f4b5b22a6c36ea607d2e2387db00011c0c23b",
       "source": "MFS"
     },
     "WEO": {
       "bytes": 36725490,
-      "path": "/home/runner/work/banking-stability-copilot/banking-stability-copilot/data/raw/sdmx_WEO_full_2026-11-21T045933Z.csv",
+      "path": "/home/runner/work/banking-stability-copilot/banking-stability-copilot/data/raw/sdmx_WEO_full_2026-12-01T053212Z.csv",
       "remote_version": "IMF.RES:WEO(9.0.0)",
       "retrieval_method": "sdmx_api",
-      "retrieved_at": "2026-11-21T04:59:35.193630+00:00",
+      "retrieved_at": "2026-12-01T05:32:16.837921+00:00",
       "sha256": "e0a46b152af5cb2aa17dcaa553f9421e769017fb8f7d2c86d373309352833abe",
       "source": "WEO"
     },
     "WGI": {
       "bytes": 2141551,
-      "path": "/home/runner/work/banking-stability-copilot/banking-stability-copilot/data/raw/worldbank_WGI_2026-11-21T050108Z.csv",
+      "path": "/home/runner/work/banking-stability-copilot/banking-stability-copilot/data/raw/worldbank_WGI_2026-12-01T053442Z.csv",
       "remote_version": null,
       "retrieval_method": "worldbank_api",
-      "retrieved_at": "2026-11-21T05:01:08.981936+00:00",
+      "retrieved_at": "2026-12-01T05:34:42.471649+00:00",
       "sha256": "f73fff8c8cb203465af763bf2a359e021e95173d7057a16aecf4d568192e1491",
       "source": "WGI"
     }
   },
   "schema_version": 1,
-  "snapshot_id": "2026-11-21",
+  "snapshot_id": "2026-12-01",
   "snapshot_status": "verified",
   "source_mode": "official_api_sdmx_worldbank",
   "sources": {
@@ -144,18 +144,18 @@
       "indicators": 398,
       "latest_observation": "2026-09-30",
       "observation_status_counts": {
-        "unknown": 1304720
+        "unknown": 1306520
       },
-      "rows": 1304720
+      "rows": 1306520
     },
     "MFS": {
       "countries": 181,
       "indicators": 91,
       "latest_observation": "2026-10-31",
       "observation_status_counts": {
-        "unknown": 4637184
+        "unknown": 4644107
       },
-      "rows": 4637184
+      "rows": 4644107
     },
     "WEO": {
       "countries": 208,
@@ -178,40 +178,5 @@
   "validation": {
     "model_checks_failed": 0,
     "model_checks_passed": 3
-  },
-  "approval": {
-    "status": "pending_owner_review",
-    "approved_by": "@MMJGGR",
-    "approved_at": "2026-11-21T05:06:22Z",
-    "authorization": "The user explicitly authorized updating the live Streamlit site with new datasets provided validation reported no errors.",
-    "scope": "Promote the 2026-11-21 official IMF SDMX and World Bank API snapshot to live Streamlit serving.",
-    "validation_run": "44868588091",
-    "promotion_pull_request": 32,
-    "release_commit": "293c80db59e163bb8f6eb9c4c887be1b35184467",
-    "limitation": "This approval is for the data snapshot promotion; it is not external model validation or classifier recertification.",
-    "review_trigger": "The direct comparison against the previous live 2026-09-15 production snapshot found 29 risk-tier changes, above the governance review threshold of 15.",
-    "production_comparison": {
-      "baseline_snapshot": "2026-09-15",
-      "baseline_risk_model_sha256": "46e88409782f0e879c26e64b73a058ea4867d2cc22185df2adbe1ba5aa6da060",
-      "candidate_snapshot": "2026-11-21",
-      "countries_compared": 201,
-      "mean_absolute_score_change": 0.2851532524040816,
-      "median_absolute_score_change": 0.2,
-      "maximum_absolute_score_change": 2,
-      "countries_with_any_score_change": 148,
-      "countries_moving_at_least_1_point": 11,
-      "countries_moving_at_least_3_points": 0,
-      "spearman_rank_correlation": 0.9783462345463895,
-      "risk_tier_changes": 29,
-      "governance_thresholds": {
-        "mean_absolute_score_change_review_if_above": 0.5,
-        "countries_moving_at_least_1_point_review_if_above": 20,
-        "spearman_review_if_below": 0.9,
-        "any_country_moving_at_least_3_points_requires_review": true,
-        "risk_tier_changes_review_if_above": 15
-      },
-      "outcome": "Owner review required: 29 risk-tier changes exceed the governance threshold of 15. Other numerical thresholds are within policy limits."
-    },
-    "note": "The live snapshot has been deployed under the user's conditional authorization, but is not represented as governance-approved pending owner review of the tier movements."
   }
 }

@@ -17,7 +17,7 @@
     },
     {
       "country_code": "HTI",
-      "detail": "ratio 3.19% outside 5-500% at all trial scales; country dropped from credit features",
+      "detail": "ratio 3.25% outside 5-500% at all trial scales; country dropped from credit features",
       "feature": "private_credit_to_gdp",
       "heuristic": "credit_to_gdp_unit_mismatch_drop"
     },
